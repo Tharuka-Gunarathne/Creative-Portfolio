@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects & Academic Work Page - Tharuka Gunarathne | BIS Projects at University of Sri Jayewardenepura.">
+  <meta name="author" content="Tharuka Gunarathne">
+  
+  <title>Projects | Tharuka Gunarathne</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <i class="fa-solid fa-code-branch"></i> Tharuka<span>.dev</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" class="nav-link" id="nav-home-link">Home</a></li>
+          <li><a href="about.html" class="nav-link" id="nav-about-link">About Me</a></li>
+          <li><a href="skills.html" class="nav-link" id="nav-skills-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link active" id="nav-projects-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link" id="nav-contact-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon" id="theme-icon"></i>
+        </button>
+
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 6rem;">
+    <!-- PROJECTS SECTION -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Academic Work Showcase</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-description">
+            Explore key academic assignments and projects highlighting system modeling, web designing, DevOps, and business analytics at University of Sri Jayewardenepura.
+          </p>
+        </div>
+
+        <div class="projects-grid" style="max-width: 900px; margin: 0 auto;">
+          <!-- Project 1: Academic Platform -->
+          <div class="glass-card project-card" id="project-card-1" style="max-width: 100%;">
+            <div class="project-img-wrapper">
+              <img src="assets/projects/uni-connect.jpeg" alt="Uni Connect university collaboration platform">
+              <div class="project-overlay">
+                <button class="btn btn-primary btn-sm open-modal-btn" data-project="1">
+                  <i class="fa-solid fa-circle-info"></i> View Details
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Uni Connect</h3>
+              <p class="project-desc">
+                A university collaboration platform built to strengthen communication, student–mentor interaction, academic and industry engagement, team coordination, knowledge sharing, and digital connectivity.
+              </p>
+
+              <div style="margin-top: 1.2rem;">
+                <h4 style="font-size: 1rem; margin-bottom: 0.6rem; color: var(--text-heading);">
+                  <i class="fa-solid fa-laptop-code" style="color: var(--accent-primary); margin-right: 0.4rem;"></i> Technologies & Tools
+                </h4>
+                <div class="project-info-section project-technologies" style="display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 1rem;">
+                  <span class="tech-tag">Astro.js</span>
+                  <span class="tech-tag">Svelte</span>
+                  <span class="tech-tag">Java</span>
+                  <span class="tech-tag">Spring Boot</span>
+                  <span class="tech-tag">PostgreSQL</span>
+                  <span class="tech-tag">REST APIs</span>
+                  <span class="tech-tag">Docker</span>
+                  <span class="tech-tag">Nginx</span>
+                  <span class="tech-tag">Microsoft Azure</span>
+                  <span class="tech-tag">GitHub</span>
+                  <span class="tech-tag">ClickUp</span>
+                  <span class="tech-tag">Jitsi Meet</span>
+                  <span class="tech-tag">CompreFace</span>
+                </div>
+
+                <h4 style="font-size: 1rem; margin-bottom: 0.6rem; color: var(--text-heading);">
+                  <i class="fa-solid fa-gears" style="color: var(--accent-secondary); margin-right: 0.4rem;"></i> Software Engineering Practices
+                </h4>
+                <div class="project-info-section project-practices" style="display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 1rem;">
+                  <span class="tech-tag">Agile Development</span>
+                  <span class="tech-tag">Scrum</span>
+                  <span class="tech-tag">Sprint Planning</span>
+                  <span class="tech-tag">Daily Stand-ups</span>
+                  <span class="tech-tag">Version Control</span>
+                  <span class="tech-tag">Requirement Analysis</span>
+                  <span class="tech-tag">System Design</span>
+                </div>
+
+                <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; margin-top: 1rem;">
+                  This project was successfully completed through the dedication, teamwork, and collaboration of our <strong style="color: var(--text-heading);">9-member development team</strong>, while following modern software engineering principles and industry-standard development practices. Grateful for the opportunity to learn, collaborate, and apply both technical and project management skills in a real-world development environment.
+                </p>
+              </div>
+
+              <div class="project-footer">
+                <span class="badge"><i class="fa-solid fa-graduation-cap"></i> University Collaboration Platform</span>
+                <a class="btn btn-outline btn-sm" href="https://github.com/Department-of-IT-FMSC-USJ/oop-project-final-uni-connect" target="_blank" rel="noopener noreferrer" aria-label="Open the Uni Connect GitHub repository">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: OneID -->
+          <div class="glass-card project-card" id="project-card-2" style="max-width: 100%;">
+            <div class="project-img-wrapper">
+              <img src="assets/projects/oneid.jpeg" alt="OneID digital government services application">
+              <div class="project-overlay">
+                <button class="btn btn-primary btn-sm open-modal-btn" data-project="2">
+                  <i class="fa-solid fa-circle-info"></i> View Details
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">OneID</h3>
+              <p class="project-desc">
+                A secure e-government application that brings NIC verification, birth certificate access, and online fine payments together in one accessible digital service.
+              </p>
+
+              <div style="margin-top: 1.2rem;">
+                <h4 style="font-size: 1rem; margin-bottom: 0.6rem; color: var(--text-heading);">
+                  <i class="fa-solid fa-laptop-code" style="color: var(--accent-primary); margin-right: 0.4rem;"></i> Technologies & Tools
+                </h4>
+                <div class="project-info-section project-technologies" style="display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 1rem;">
+                  <span class="tech-tag">HTML</span>
+                  <span class="tech-tag">CSS</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">MySQL</span>
+                  <span class="tech-tag">Figma</span>
+                  <span class="tech-tag">GitHub</span>
+                  <span class="tech-tag">VS Code</span>
+                </div>
+
+                <h4 style="font-size: 1rem; margin-bottom: 0.6rem; color: var(--text-heading);">
+                  <i class="fa-solid fa-gears" style="color: var(--accent-secondary); margin-right: 0.4rem;"></i> Software Engineering Practices
+                </h4>
+                <div class="project-info-section project-practices" style="display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 1rem;">
+                  <span class="tech-tag">Agile Development</span>
+                  <span class="tech-tag">Scrum</span>
+                  <span class="tech-tag">Sprint Planning</span>
+                  <span class="tech-tag">Daily Stand-ups</span>
+                  <span class="tech-tag">Version Control</span>
+                  <span class="tech-tag">Requirement Analysis</span>
+                  <span class="tech-tag">System Design</span>
+                </div>
+
+                <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; margin-top: 1rem;">
+                  OneID was designed to improve service accessibility, reduce paperwork, and make public-sector processes more efficient through a secure, scalable, and user-friendly experience. The project strengthened my skills in system analysis, application design, and collaborative development.
+                </p>
+              </div>
+
+              <div class="project-footer">
+                <span class="badge"><i class="fa-solid fa-landmark"></i> E-Government Service Platform</span>
+                <a class="btn btn-outline btn-sm" href="https://github.com/Department-of-IT-FMSC-USJ/group-project-group-4" target="_blank" rel="noopener noreferrer" aria-label="Open the OneID GitHub repository">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-code-branch"></i> Tharuka<span>.dev</span>
+      </a>
+      <p class="footer-text">
+        © 2026 Tharuka Gunarathne.
+      </p>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAILS MODAL -->
+  <div class="modal-backdrop" id="project-modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Dynamic Modal Content populated via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>

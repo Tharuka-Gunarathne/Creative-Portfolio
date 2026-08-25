@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+      content="Skills Page - Tharuka Gunarathne | AWS Certifications, DevOps, Cloud Architecture, CIMA Accounting, Back-End Web Dev, and AIESEC Leadership Skills.">
+    <meta name="author" content="Tharuka Gunarathne">
+
+    <title>Skills | Tharuka Gunarathne</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+
+  <body>
+
+    <!-- NAVIGATION HEADER -->
+    <header class="navbar">
+      <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <i class="fa-solid fa-code-branch"></i> Tharuka<span>.dev</span>
+        </a>
+
+        <nav>
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link" id="nav-home-link">Home</a></li>
+            <li><a href="about.html" class="nav-link" id="nav-about-link">About Me</a></li>
+            <li><a href="skills.html" class="nav-link active" id="nav-skills-link">Skills</a></li>
+            <li><a href="projects.html" class="nav-link" id="nav-projects-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link" id="nav-contact-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Theme">
+            <i class="fa-solid fa-moon" id="theme-icon"></i>
+          </button>
+
+          <button class="hamburger" id="hamburger-btn" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main style="padding-top: 6rem;">
+      <!-- SKILLS SECTION -->
+      <section id="skills" class="section-padding">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Competencies & Tools</span>
+            <h2 class="section-title">Technical & Leadership Skills</h2>
+            <p class="section-description">
+              A comprehensive matrix of technical skillsets, AWS Cloud technologies, CIMA financial management
+              expertise, and AIESEC leadership competencies.
+            </p>
+          </div>
+
+          <!-- Filter buttons -->
+          <div class="skills-filter">
+            <button class="filter-btn active" data-filter="all" id="skill-filter-all">All Skills</button>
+            <button class="filter-btn" data-filter="cloud" id="skill-filter-cloud">AWS & DevOps</button>
+            <button class="filter-btn" data-filter="technical" id="skill-filter-tech">Web & DB Dev</button>
+            <button class="filter-btn" data-filter="finance" id="skill-filter-finance">CIMA Accounting</button>
+            <button class="filter-btn" data-filter="leadership" id="skill-filter-lead">Leadership & IR</button>
+          </div>
+
+          <!-- Skills Grid -->
+          <div class="skills-grid" id="skills-grid-container">
+            <div class="glass-card skill-card" data-category="cloud">
+              <div class="skill-header">
+                <div class="skill-icon" style="color: #ff9900;"><i class="fa-brands fa-aws"></i></div>
+                <div class="skill-name-wrapper">
+                  <h4>AWS Solution Architecture</h4>
+                  <span>EC2, EBS, S3, IAM & Cloud Practitioner</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card" data-category="cloud">
+              <div class="skill-header">
+                <div class="skill-icon"><i class="fa-solid fa-infinity"></i></div>
+                <div class="skill-name-wrapper">
+                  <h4>DevOps & Site Reliability</h4>
+                  <span>Linux Administration, CI/CD, Docker</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card" data-category="technical">
+              <div class="skill-header">
+                <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                <div class="skill-name-wrapper">
+                  <h4>Back-End Web Development</h4>
+                  <span>Node.js, Express, Python, REST APIs</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card" data-category="technical">
+              <div class="skill-header">
+                <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                <div class="skill-name-wrapper">
+                  <h4>Database Design & SQL</h4>
+                  <span>PostgreSQL, Relational Modeling, ERD</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card" data-category="finance">
+              <div class="skill-header">
+                <div class="skill-icon" style="color: var(--accent-secondary);"><i class="fa-solid fa-calculator"></i>
+                </div>
+                <div class="skill-name-wrapper">
+                  <h4>CIMA Strategic Level & Accounting</h4>
+                  <span>Management Accounting, Financial Reporting</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card" data-category="finance">
+              <div class="skill-header">
+                <div class="skill-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <div class="skill-name-wrapper">
+                  <h4>Project Management & Business Economics</h4>
+                  <span>Strategic Planning & Financial Analytics</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card" data-category="leadership">
+              <div class="skill-header">
+                <div class="skill-icon" style="color: var(--accent-emerald);"><i class="fa-solid fa-earth-americas"></i>
+                </div>
+                <div class="skill-name-wrapper">
+                  <h4>International Relations & Talent Matching</h4>
+                  <span>Global Partnership Strategy (AIESEC LCVP)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card skill-card" data-category="leadership">
+              <div class="skill-header">
+                <div class="skill-icon"><i class="fa-solid fa-users"></i></div>
+                <div class="skill-name-wrapper">
+                  <h4>Human Resources & Talent Management</h4>
+                  <span>Recruitment, Member Engagement & Pitching</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-code-branch"></i> Tharuka<span>.dev</span>
+        </a>
+        <p class="footer-text">
+          © 2026 Tharuka Gunarathne.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+  </body>
+
+</html>

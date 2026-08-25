@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Page - Tharuka Gunarathne | Send a message, academic inquiries, and links to professional social profiles.">
+  <meta name="author" content="Tharuka Gunarathne">
+  
+  <title>Contact | Tharuka Gunarathne</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <i class="fa-solid fa-code-branch"></i> Tharuka<span>.dev</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" class="nav-link" id="nav-home-link">Home</a></li>
+          <li><a href="about.html" class="nav-link" id="nav-about-link">About Me</a></li>
+          <li><a href="skills.html" class="nav-link" id="nav-skills-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link" id="nav-projects-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link active" id="nav-contact-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon" id="theme-icon"></i>
+        </button>
+
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main style="padding-top: 6rem;">
+    <!-- CONTACT SECTION -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Get In Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-description">
+            Have a project in mind, an internship opportunity, or an academic inquiry? Feel free to send a message!
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Cards & Socials -->
+          <div class="contact-info-cards">
+            <div class="glass-card info-card">
+              <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="info-details">
+                <h5>Email Address</h5>
+                <a href="mailto:tharukagunaratne2003@gmail.com">tharukagunaratne2003@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="glass-card info-card">
+              <div class="info-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="info-details">
+                <h5>University & Department</h5>
+                <p>University of Sri Jayewardenepura</p>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Department of Information Technology · Faculty of Management Studies and Commerce</p>
+              </div>
+            </div>
+
+            <div class="glass-card info-card">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="info-details">
+                <h5>Location</h5>
+                <p>Nugegoda / Colombo, Sri Lanka</p>
+              </div>
+            </div>
+
+            <!-- Social Media Links -->
+            <div class="glass-card" style="padding: 1.5rem;">
+              <h5 style="margin-bottom: 0.8rem; text-transform: uppercase; letter-spacing: 1px; font-size: 0.85rem; color: var(--text-muted);">
+                Professional Social Networks
+              </h5>
+              <div class="social-links">
+                <a href="https://www.linkedin.com/in/tharuka-gunarathne-5a16572b5/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn Profile" id="social-linkedin">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/Tharuka-Gunarathne" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub Profile" id="social-github">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="glass-card">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="form-name">Full Name *</label>
+                <input type="text" id="form-name" class="form-control" placeholder="John Doe" required>
+                <span class="form-error" id="error-name">Please enter your name.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="form-email">Email Address *</label>
+                <input type="email" id="form-email" class="form-control" placeholder="john@example.com" required>
+                <span class="form-error" id="error-email">Please enter a valid email address.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <select id="form-subject" class="form-control">
+                  <option value="General Inquiry">General Inquiry</option>
+                  <option value="BIS Internship Opportunity">BIS Internship Opportunity</option>
+                  <option value="Project Collaboration">Project Collaboration</option>
+                  <option value="Academic Inquiry">Academic Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Message *</label>
+                <textarea id="form-message" class="form-control" placeholder="Write your message here..." required></textarea>
+                <span class="form-error" id="error-message">Please enter a message (at least 10 characters).</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" id="form-submit-btn" style="width: 100%;">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-code-branch"></i> Tharuka<span>.dev</span>
+      </a>
+      <p class="footer-text">
+        © 2026 Tharuka Gunarathne.
+      </p>
+    </div>
+  </footer>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-notification" id="toast-notification">
+    <i class="fa-solid fa-circle-check toast-icon"></i>
+    <div class="toast-text">
+      <h5 style="margin: 0; font-size: 0.95rem;">Message Sent!</h5>
+      <p style="margin: 0; font-size: 0.8rem; color: var(--text-muted);" id="toast-message-text">Thank you for reaching out. I will get back to you soon.</p>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
