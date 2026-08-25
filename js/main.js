@@ -10,9 +10,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const typewriterWords = [
     "DevOps & SRE Engineering",
     "AWS Cloud Architecture",
-    "CIMA Strategic Accounting",
-    "Systems Analysis & Web Dev",
-    "AIESEC Leadership & IR"
+    "Systems Analysis & Web Dev"
+
   ];
   let wordIndex = 0;
   let charIndex = 0;
